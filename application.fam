@@ -1,0 +1,10 @@
+App(
+    appid="psram64h_test",
+    name="PSRAM64H Test",
+    apptype=FlipperAppType.EXTERNAL,
+    sources=["ram_app.c", "psram64h.c", "psram64h_test.c"],
+    entry_point="psram64h_test_app",
+    requires=["gui"],
+    stack_size=8 * 1024,
+    fap_category="Tools",
+)
